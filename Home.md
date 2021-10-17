@@ -20,6 +20,6 @@
 |4| this = new StudyDatabaseItem("Test", true)<br> o = new StudyDatabaseItem("Test", false) | False |
 |5| this = new StudyDatabaseItem("Test", true)<br> o = new StudyDatabaseItem("Testy", true) | False |
 |6| this = new StudyDatabaseItem("Test", true)<br> o = new StudyDatabaseItem(null, true) | False |
-|7| this = new StudyDatabaseItem(null, true)<br> o = StudyDatabaseItem("Test", true)<br> o = item | False |
+|7| this = new StudyDatabaseItem(null, true)<br> o = new StudyDatabaseItem("Test", true) | False |
 
 
